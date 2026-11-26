@@ -1,0 +1,21 @@
+{
+  "name": "Herramientas prestadas · KUPPEL",
+  "short_name": "Herramientas",
+  "description": "Herramientas y materiales prestados de KUPPEL",
+  "background_color": "#A28204",
+  "theme_color": "#A28204",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/MigueElPublicista/KUPPEL/main/open-graph_1200x1200.jpg",
+      "sizes": "1200x1200",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "https://raw.githubusercontent.com/MigueElPublicista/KUPPEL/main/open-graph_1200x1200.jpg",
+      "sizes": "1200x1200",
+      "type": "image/jpeg",
+      "purpose": "maskable"
+    }
+  ]
+}
